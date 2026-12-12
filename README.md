@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:12/12/2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -17,17 +17,63 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 9. Provide a clear button to reset the calculator.
 10. Test the calculator with different arithmetic operations.
 
-## PROGRAM
+## PROGRAM:
+```html
+calculator.html
+
+<html>
+<head>
+    <title>Calculator</title>
+    <script>
+        function Append(x) {
+            document.getElementById("display").value += x;
+        }
+
+        function equal() {
+            document.getElementById("display").value =
+                eval(document.getElementById("display").value);
+        }
+
+        function AC() {
+            document.getElementById("display").value = "";
+        }
+    </script>
+</head>
+<body>
+    <input type="text" id="display" readonly>
+    <br><br>
+    <button onclick="Append('7')">7</button>
+    <button onclick="Append('8')">8</button>
+    <button onclick="Append('9')">9</button>
+    <button onclick="Append('+')">+</button>
+    <br><br>
+    <button onclick="Append('4')">4</button>
+    <button onclick="Append('5')">5</button>
+    <button onclick="Append('6')">6</button>
+    <button onclick="Append('-')">-</button>
+    <br><br>
+    <button onclick="Append('1')">1</button>
+    <button onclick="Append('2')">2</button>
+    <button onclick="Append('3')">3</button>
+    <button onclick="Append('*')">*</button>
+    <br><br>
+    <button onclick="Append('0')">0</button>
+    <button onclick="Append('/')">/</button>
+    <button onclick="equal()">=</button>
+    <button onclick="AC()">AC</button>
+</body>
+</html>
+```
 
 
 
-## OUTPUT
 
 
-## RESULT
+## OUTPUT:
+<img width="1911" height="834" alt="image" src="https://github.com/user-attachments/assets/97209b30-50ad-4fb9-8ce5-d71a3d5e7d10" />
+
+
+## RESULT:
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
-## RESULT
-
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
